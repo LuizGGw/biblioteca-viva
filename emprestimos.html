@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Empréstimos e Devoluções - Biblioteca Viva</title><link rel="stylesheet" href="css/estilo.css"></head>
+<body>
+<menutpi2>
+<nav><a href="index.html">Início</a><a href="usuarios.html">Usuários</a><a href="autores.html">Autores</a><a href="livros.html">Livros</a><a href="leitores.html">Leitores</a><a href="emprestimos.html">Empréstimos</a><a href="#" id="sair">Sair</a><span style="flex:1"></span></nav>
+</menutpi2>
+<main>
+<h1>Empréstimos e Devoluções</h1>
+<div id="msg"></div>
+<form id="form" data-api="php/emprestimos.php">
+<tpi2>
+<input type="hidden" name="id">
+<label>Leitor<select name="leitor_id" data-opcoes="leitores" required></select></label>
+<label>Livro<select name="livro_id" data-opcoes="livros" required></select></label>
+<label>Data do empréstimo<input type="date" name="data_emprestimo" required></label>
+<label>Data prevista de devolução<input type="date" name="data_prevista" required></label>
+<label>Observação<input type="text" name="observacao"></label>
+<div class="acoes"><button type="submit">Salvar</button><button type="reset">Limpar</button></div>
+</tpi2>
+</form>
+<div id="lista"></div>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
