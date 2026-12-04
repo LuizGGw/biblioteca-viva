@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cadastro de Usuários - Biblioteca Viva</title><link rel="stylesheet" href="css/estilo.css"></head>
+<body>
+<menutpi2>
+<nav><a href="index.html">Início</a><a href="usuarios.html">Usuários</a><a href="autores.html">Autores</a><a href="livros.html">Livros</a><a href="leitores.html">Leitores</a><a href="emprestimos.html">Empréstimos</a><a href="#" id="sair">Sair</a><span style="flex:1"></span></nav>
+</menutpi2>
+<main>
+<h1>Cadastro de Usuários</h1>
+<div id="msg"></div>
+<form id="form" data-api="php/usuarios.php">
+<tpi2>
+<input type="hidden" name="id">
+<label>Nome completo<input type="text" name="nome" required></label>
+<label>E-mail<input type="email" name="email" required></label>
+<label>Login<input type="text" name="login" required maxlength="20"></label>
+<label>Senha (mín. 6; em branco mantém)<input type="password" name="senha"></label>
+<label>Perfil<select name="perfil" required><option value="bibliotecario">bibliotecario</option><option value="admin">admin</option></select></label>
+<div class="acoes"><button type="submit">Salvar</button><button type="reset">Limpar</button></div>
+</tpi2>
+</form>
+<div id="lista"></div>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
